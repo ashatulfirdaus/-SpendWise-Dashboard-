@@ -1,36 +1,52 @@
 
-# SpendWise Dashboard Shell
+
+# SpendWise Dashboard
 
 ## Project Description
-SpendWise is a personal finance dashboard designed to help users view their financial information and monthly expenses.
+SpendWise is a personal finance and budget tracking application. It helps users manage their monthly budget, record expenses and calculate their remaining balance.
 
-This project focuses on creating a modern and responsive dashboard layout using HTML and CSS.
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
 ## Project Files
 
-### 1. index.html
-This file contains the structure of the dashboard, including:
-- Sidebar navigation menu
-- Dashboard header
-- Financial summary
-- Six expense category cards
+### index.html
+Provides the structure of the SpendWise dashboard, including the sidebar, header, financial summary and expense category cards.
 
-### 2. style.css
-This file controls the appearance and layout of the dashboard.
+### style.css
+Controls the design and layout using CSS Grid, Flexbox, CSS variables and responsive media queries.
 
-It uses:
-- CSS Grid for the overall layout and category cards.
-- Flexbox for the header, sidebar and card content.
-- CSS variables for the colour theme.
-- Media queries for responsive design.
-- Hover and keyboard focus animations for the cards.
-- Dark theme using the system colour preference.
+### script.js
+Contains the JavaScript code used to collect budget information, calculate expenses and display the remaining balance.
 
-### 3. README.md
-This file explains the project and describes the purpose of each file.
+## JavaScript Concepts Implemented
 
-## Responsive Design
-The dashboard changes into a single-column layout on screens smaller than 768px.
+### 1. Variables
+Variables are used to store the monthly budget and different expense amounts, such as food, transport, rent and utilities.
+
+### 2. Data Types
+Numbers are used to store budget and expense values. Strings are used when displaying text messages.
+
+### 3. User Input
+The prompt() function collects the monthly budget and expense information from the user.
+
+### 4. Budget Calculations
+The application adds all expenses to calculate total spending. It then subtracts total expenses from the monthly budget to determine the remaining balance.
+
+### 5. Functions
+Reusable functions are used to collect information, calculate total expenses, calculate the remaining balance and display the budget report.
+
+### 6. Conditional Statements and Loops
+If and else statements check the budget status and validate user input. A for...of loop checks that expense values are valid.
+
+### 7. Console Output
+The console.log() function displays the budget report, total expenses and remaining balance in the browser console.
+
+## Testing
+The application is tested using different budget and expense values to confirm that the calculations work correctly.
 
 ## Conclusion
-The SpendWise Dashboard Shell provides a clean and responsive foundation for a personal finance management application.
+SpendWise provides a foundation for a personal finance application by combining HTML, CSS and JavaScript to manage and calculate budget information.
+
